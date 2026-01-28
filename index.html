@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRACTICE</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body>
+
+    <div class="w-330 mx-auto">
+      <div
+        class="max-w-md mx-auto mt-20 p-6 bg-white shadow-xl rounded-lg"
+        id="titleOne"
+      >
+        <h1 class="text-center font-bold text-2xl text-black pb-2.5">
+          Wanna Play A Game?
+        </h1>
+
+        <input
+          type="text"
+          placeholder="What's Your Name?"
+          id="inputOne"
+          class="px-5 mt-8 w-full input input-bordered text-black rounded-2xl border-2 border-black bg-white"
+        />
+        <button
+          id="btnOne"
+          class="w-45 h-10 bg-[#7041D3] rounded-3xl mt-8 ml-30"
+        >
+          Start Game
+        </button>
+        <div class="mt-8 hidden" id="errorOne">
+            <h2  class="text-center bg-red-500 font-bold rounded-2xl">Name Is Missing</h2>
+        </div>
+      </div>
+      <!-- ------------------------------------------ -->
+              <div class=" max-w-md mx-auto mt-20 p-6 bg-white shadow-xl rounded-lg hidden " id="titleTwo" >
+                <h1 class="text-center font-bold text-2xl text-black pb-2.5" id="textOne">Player-1</h1>
+                <input type="number" id="inputTwo" placeholder="Please input the number" class="px-5 mt-8 w-full input input-bordered text-black rounded-2xl border-2 border-black bg-white " />
+                <button id="btnTwo" class="w-45 h-10 bg-[#7041D3] rounded-3xl mt-8 ml-30">Let's Play Game</button>
+                <div class="mt-10 hidden" id="errorTwo">
+                    <h2 class="text-center bg-red-500 font-bold rounded-2xl">Please Give A Number!</h2>
+                </div>
+            </div>
+            <!-- ----------------------------------------- -->
+                <div class=" max-w-md mx-auto mt-20 p-6 bg-white shadow-xl rounded-lg hidden " id="titleThree" >
+                <h1 class="text-center font-bold text-2xl text-black pb-2.5" >Player-2</h1>
+                <input type="text" id="inputThree" placeholder="What Is Your Name?" class="px-5 mt-8 w-full input input-bordered text-black rounded-2xl border-2 border-black bg-white " />
+                <button id="btnThree" class="w-45 h-10 bg-[#7041D3] rounded-3xl mt-8 ml-30">Let's Play Game</button>
+                <div class="mt-10 hidden" id="errorThree">
+                    <h2 class="text-center bg-red-500 font-bold rounded-2xl">Name Is Missing!</h2>
+                </div>
+            </div>
+            <!-- ------------------------------------------------------ -->
+                 <div class=" max-w-md mx-auto mt-20 p-6 bg-white shadow-xl rounded-lg hidden " id="titleFour" >
+                <h1 class="text-center font-bold text-2xl text-black pb-2.5" id="textTwo" >Player-2</h1>
+                <input type="number" id="inputFour" placeholder="Please input the number" class="px-5 mt-8 w-full input input-bordered text-black rounded-2xl border-2 border-black bg-white " />
+                <button id="btnFour" class="w-45 h-10 bg-[#7041D3] rounded-3xl mt-8 ml-30">Let's Play Game</button>
+                <div class="mt-10 hidden" id="errorFour">
+                    <h2 class="text-center bg-red-500 font-bold rounded-2xl">Please Give A Number!</h2>
+                </div>
+            </div> 
+                 <!-------------------------------------------------------  -->
+                 <div class=" max-w-md mx-auto mt-20 p-6 bg-white shadow-xl rounded-lg hidden" id="result">
+                    <h2 id="winText" class="text-3xl text-center text-black font-bold mb-10 mt-5">Congratulations!!</h2>
+                    <h2 id="winText" class="text-2xl text-center text-black font-bold">You Guessed Right!</h2>
+                 </div>
+                 <div class="max-w-md mx-auto mt-20 p-6 bg-white shadow-xl rounded-lg hidden" id="wrong">
+                    <h2 class="text-3xl text-center text-red-700 font-bold"> TRY AGAIN!</h2>
+                 </div>
+
+        </div>
+    
+     
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
